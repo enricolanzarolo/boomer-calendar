@@ -79,3 +79,9 @@ flutter run
 ```
 
 > ⚠️ Ricorda di aggiungere il tuo `google-services.json` in `android/app/` prima di eseguire l'app.
+
+## Note sullo sviluppo
+
+Ho ideato e progettato l'app: funzionalità, struttura delle schermate,
+gestione di categorie, ricorrenze e backup. Il codice Flutter è stato
+generato con il supporto dell'AI, seguendo le mie specifiche.
