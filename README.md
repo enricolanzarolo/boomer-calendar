@@ -1,4 +1,4 @@
-# 📅 BoomerCalendar 2026
+# BoomerCalendar 2026
 
 Un'app calendario Android completa, offline-first, pensata per essere semplice e intuitiva per utenti non tecnologici. Nessun abbonamento, nessuna pubblicità, nessun account obbligatorio.
 
@@ -6,7 +6,7 @@ Un'app calendario Android completa, offline-first, pensata per essere semplice e
 
 ---
 
-## ✨ Funzionalità
+## Funzionalità
 
 ### Calendario
 - **Vista mensile** con pallini colorati sui giorni con eventi (colore = categoria)
@@ -47,7 +47,7 @@ Un'app calendario Android completa, offline-first, pensata per essere semplice e
 
 ---
 
-## 🛠 Tecnologie
+## Tecnologie
 
 | Tecnologia | Utilizzo |
 |---|---|
@@ -60,7 +60,7 @@ Un'app calendario Android completa, offline-first, pensata per essere semplice e
 
 ---
 
-## 🔒 Privacy & Sicurezza
+## Privacy & Sicurezza
 
 Le credenziali Google (`google-services.json`) non sono incluse nel repository.  
 Per configurare il progetto crea il tuo file seguendo la [documentazione ufficiale di Google](https://firebase.google.com/docs/android/setup).
@@ -69,7 +69,7 @@ Crea un file `.env` partendo da `.env.example` e inserisci le tue chiavi.
 
 ---
 
-## 📁 Setup
+## Setup
 
 ```bash
 git clone https://github.com/enricolanzarolo/progetto_completato.git
